@@ -7,5 +7,5 @@ echo "Hello batch-21, We are learning Jenkins"
 echo "Good morning batch-22, We are learning GitHub"
 echo "We are learning branching strategies"
 echo " Hello, Good morning, we are learning Github"
-echo "hello to all"
+echo "hello"
 
